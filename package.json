@@ -1,0 +1,27 @@
+{
+  "name": "clanops-bot",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/firsttimetesting/clanops-bot.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/firsttimetesting/clanops-bot/issues"
+  },
+  "homepage": "https://github.com/firsttimetesting/clanops-bot#readme",
+  "dependencies": {
+    "@discordjs/rest": "^2.6.1",
+    "discord-api-types": "^0.38.47",
+    "discord.js": "^14.26.4",
+    "dotenv": "^17.4.2"
+  }
+}
