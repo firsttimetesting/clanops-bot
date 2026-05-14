@@ -24,8 +24,8 @@ for (const file of commandFiles) {
 
 const rest = new REST({ version: "10" }).setToken(process.env.DISCORD_TOKEN);
 
-const CLIENT_ID = "1503751701507604561";
-const GUILD_ID = "1503750909958684863";
+const CLIENT_ID = process.env.CLIENT_ID;
+const GUILD_ID = process.env.GUILD_ID;
 
 (async () => {
   try {

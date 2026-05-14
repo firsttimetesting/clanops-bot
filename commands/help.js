@@ -3,6 +3,8 @@ const {
   EmbedBuilder,
 } = require("discord.js");
 
+const config = require("../config");
+
 module.exports = {
   data: new SlashCommandBuilder()
     .setName("help")
@@ -28,7 +30,8 @@ module.exports = {
     const helpEmbed = new EmbedBuilder()
       .setTitle("ClanOps Commands")
       .setDescription("Here are the available bot commands.")
-      .setFooter({ text: "ClanOps Bot" })
+      .setColor(config.embedColor)
+      .setFooter({ text: config.footerText })
       .setTimestamp();
 
     for (const category in categories) {
